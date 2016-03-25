@@ -2,11 +2,27 @@
 
 my name is arish kapoor  I am 14 years old  I am read in 8th class
 my school name is Bharti public high school sidhbari
-my best friend is roine  he is 11 year old 
-ajj  roine aur arish ne truck ka invension kiya hai
+my best friend is anil  he is 11 year old 
+ajj  ronie aur arish ne truck ka invension kiya hai
 Nitin aur suchata didi nai ajj bus,butterfly aur sheep bnaya hai
 pichle kal hum saab nai tree house project ke baare main socha 
 aur bonee ko saab se pheele yahe idea bonee ko aya
 Ajj didi aur piyush ka hath kaat gaya
-sakham nae ajj puppet banaya ajj hum saab loage project ke liye things bna rahe hai 
-jisea hum loag  
+sakham nae ajj puppet banaya ajj hum saab loage project ke liye things bna rahe hai  
+jo ki bhut ache hai jise hum tree house project ke liye fund collect kar rahe hai  
+
+### march,25,2016mit 
+ajj didi early morning Main jalde get up ho gaye the kyu ki aunho ne mujh se promish kiya tha  didi ki tara hum saab logeo ko apna promise nahi todna chahiye kyo yaah gandi baath hai
+ajj sochata didi nai meri Email ID bhi bna di hai swarit nae ajj pistal [gun] bnaye hai
+ajj didi nai solar lamp invent kiya jo ki bhut beautiful hai
+ajj hamare group main new man aya hai yugnish rana 
+ajj anil ki bajha se mere ko didi se dant padi gish se mujhe acha nahi laga 
+ajj suchata didi nain saab logo ki help ki jise se humare tree house project ka fund collect hoga aur tree house project ka kaam jalde se complete ho jaye ga
+ajj bhut din bad sumit yaha aya aur auce humare bhut help bhi ki 
+ajj saab loage nain mile kar safae ki aur room ko saaf kaar diya aur room bhut acha lag raha tha 
+main ajj priya didi ke laptop par bhut kuch likha tha but save nahi hua 
+jise se muche ye saab dobaara karna pada jise mujhe much kil hue thi
+priya didi nain ajj fields main ja kar flower collect kiya aur didi nae roneet ko photograp click karna sikha aur roneet nain bhut jaada photo click kiya 
+ajj maine telescope se flower ko baada kar ke dekha tao flower bhut beautiful dekhae de rahe the
+ajj kanu nae phele bar room ki saafaye ki aur saath main sahil bhi saafaye kaar raha tha boone ajj gaandi baate bhi kar raha tha ajj mujhe didi ke ghar main jaada maja nahi aya kyuo ki sochata didi nain mujhe danta wo bhi anoil ki bajhe se 
+ 
