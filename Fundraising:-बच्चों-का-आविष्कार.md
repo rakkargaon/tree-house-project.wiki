@@ -24,5 +24,9 @@ main ajj priya didi ke laptop par bhut kuch likha tha but save nahi hua
 jise se muche ye saab dobaara karna pada jise mujhe much kil hue thi
 priya didi nain ajj fields main ja kar flower collect kiya aur didi nae roneet ko photograp click karna sikha aur roneet nain bhut jaada photo click kiya 
 ajj maine telescope se flower ko baada kar ke dekha tao flower bhut beautiful dekhae de rahe the
-ajj kanu nae phele bar room ki saafaye ki aur saath main sahil bhi saafaye kaar raha tha boone ajj gaandi baate bhi kar raha tha ajj mujhe didi ke ghar main jaada maja nahi aya kyuo ki sochata didi nain mujhe danta wo bhi anoil ki bajhe se 
- 
+ajj kanu nae phele bar room ki saafaye ki aur saath main sahil bhi saafaye kaar raha tha boone ajj gaandi baate bhi kar raha tha ajj mujhe didi ke ghar main jaada maja nahi aya kyuo ki sochata didi nain mujhe danta wo bhi anoil ki bajhe se  
+ ### 26,march,2016
+ajj hum logo ne aya kar didi ko jalde se jalde wake up kiya tha aur didi uth gaye aur door khola jise se hum andar aya gaye aur tree house project ke liye kaam kare ke liye mehanat kar rahe the 
+aur didi aur swarit nain aak truck bana ya thai aur wo truck bhut acha lag raha tha aur fhir wo truck gayab ho gaya 
+piyush nain ek baja  ya thai aur manav nain ak  chiar banaye thai jo ki bhut achi thi
+aur anil ak [wewsite] bana raha hai jise main hamare tree house 
