@@ -43,5 +43,5 @@ gaya toh phir hum auch ki complate panchayt main nahi denge agar nahi mana toh h
 
 ### 27,march,2016
 * ajj swarit aur sahil raat ko didi ke ghar main soa thai  aur wo raat ko 1.00am bage soa tha aunone raat ko ake painting banaye thi jise main btaya gaya hai ek amir admi aur ek grib admi amir admi apne ghar ka kachra bhar girata hai aur grib admi apne ghar ka kachra collect karta hai aur aun kachre se kuch chije bana ta tha
-*  ajj sumit nain ake truck bnaya tha aur auce main  
-
+*  ajj sumit nain ake truck bnaya tha aur auce main waste things ki collection thi 
+* 
