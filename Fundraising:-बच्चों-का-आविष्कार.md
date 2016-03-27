@@ -40,5 +40,8 @@
 * pardan aunty nain humare application main sigh aur stamp lga de aur WO Application hum logo nain didi ke ghar par rakhi hai didi auch application ki ct copy bhi Bana lage jise hum old man ko once more warrning denge agar wo man 
 gaya toh phir hum auch ki complate panchayt main nahi denge agar nahi mana toh hum panchayt ko jaye gain 
 * humare saath didi bhi panchayt ko jaye gae 
+
 ### 27,march,2016
+* ajj swarit aur sahil raat ko didi ke ghar main soa thai  aur wo raat ko 1.00am bage soa tha aunone raat ko ake painting banaye thi jise main btaya gaya hai ek amir admi aur ek grib admi amir admi apne ghar ka kachra bhar girata hai aur grib admi apne ghar ka kachra collect karta hai aur aun kachre se kuch chije bana ta tha
+*  ajj sumit nain ake truck bnaya tha aur auce main  
 
