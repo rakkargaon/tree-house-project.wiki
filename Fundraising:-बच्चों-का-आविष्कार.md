@@ -34,5 +34,7 @@
 * aur hum saab loage nain fields main ja kar meeting bhi ki aur auch meeting main bhut sari achi bate bhi huai thi jise hum saab logeo ko acha laga laga thai
 * aur hum loago nain waha par cricket bhi khala thai phir didi chale gaye to saare loage bhi chaale gaye aur phir cricket khalne main maja nahi aya raha thai phir main bhi ghar chala gaya thai
 * phir main aur mere friends doobara bha par aye phir cricket khelne lage phir kuch time bad aek old man means [bharmu das] bha par aya aur humare aupar stone aur wood se maarne laga hum saab loage daar ge aur bha se bhag gaye 
-* phir auch ne humare wicket phank di aur humre ball ko apne pocket main dall kar apne ghar lae gaye aur humare balls har roj le jata hai aur hume har roj RS.70 se more loss karta hai 
-* mein bullet try kar rahi hoon
+* phir auch ne humare wicket phank di aur humre ball ko apne pocket main dall kar apne ghar lae gaye aur humare balls har roj le jata hai aur hume har roj RS.70 se more loss karta hai
+*phir wo old man humare ball ko le kar apne ghare challa gaya aur auch ne humare ball bapich nahi ki aur wo humare ball le kar pardan aunty ke ghar chale gaye aur bha par humare chikayate kar di aur humare ball nahin di aur uase ghar le gaye 
+*aur hum saab 
+
