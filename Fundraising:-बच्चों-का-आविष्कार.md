@@ -37,4 +37,6 @@
 * phir auch ne humare wicket phank di aur humre ball ko apne pocket main dall kar apne ghar lae gaye aur humare balls har roj le jata hai aur hume har roj RS.70 se more loss karta hai
 * phir wo old man humare ball ko le kar apne ghare challa gaya aur auch ne humare ball bapich nahi ki aur wo humare ball le kar pardan aunty ke ghar chale gaye aur bha par humare chikayate kar di aur humare ball nahin di aur uase ghar le gaye 
 * aur hum saab loage old man ke jane ke baad pardan aunty ke pass gaye aur aunke khilaf application likhe hai aur humare saath humare gwah suchata didi aur priya didi bhi hai jo ki humare gawahi degi 
-* pardan aunty nain humare application main sigh aur stamp lga de aur WO Application hum logo nain didi ke ghar par rakhi hai didi auch application ki ct copy bhi Bana lage jise hum old man ko once more warrning denge 
+* pardan aunty nain humare application main sigh aur stamp lga de aur WO Application hum logo nain didi ke ghar par rakhi hai didi auch application ki ct copy bhi Bana lage jise hum old man ko once more warrning denge agar wo man 
+gaya toh phir hum auch ki complate panchayt main nahi denge agar nahi mana toh hum panchayt ko jaye gain 
+* humare saath didi bhi panchayt ko jaye gae 
