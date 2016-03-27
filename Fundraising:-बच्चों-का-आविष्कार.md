@@ -11,7 +11,7 @@
 * sakham nae ajj puppet banaya ajj hum saab loage project ke liye things bna rahe hai  
 * jo ki bhut ache hai jise hum tree house project ke liye fund collect kar rahe hai  
 
-### march,25,2016mit 
+### march,25,2016
 * ajj didi early morning Main jalde get up ho gaye the kyu ki aunho ne mujh se promish kiya tha  didi ki tara hum saab logeo ko apna promise nahi todna chahiye kyo yaah gandi baath hai
 * ajj sochata didi nai meri Email ID bhi bna di hai swarit nae ajj pistal [gun] bnaye hai
 * ajj didi nai solar lamp invent kiya jo ki bhut beautiful hai
