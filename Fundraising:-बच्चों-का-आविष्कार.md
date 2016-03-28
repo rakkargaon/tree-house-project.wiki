@@ -51,7 +51,12 @@ gaya toh phir hum auch ki complate panchayt main nahi denge agar nahi mana toh h
 * safaee ke baad hum loage cricket khel ne ke liye fields main jane lage aur humne didi ko bola ki ap bhi humare saath khelne fields main chalo didi phir didi nain kha ki main tum loago se BOR ho gaye hu jaab didi nain yahe kaha tou ujhe bhut gillte feel hua 
 * kal kisi nai suchata didi ka laptop kharab kar diya aur didi nain humare class Lga di suchata didi ko badi jal de gussa a jata hai jo ki acha nahi hai 
 
+
 ### 28,march,2016
 
-* ajj humare group main 2 more girls nain entry ki thi aur aek boy kartik bhi aya hai ajj harshit nain didi ko bhut prarisan kiya tha
+* ajj humare group main 2 more girls nain entry ki thi aur aek boy kartik bhi aya hai ajj harshit nain didi ko bhut prarsan kiya tha
+* ajj cricket khelte bakat mene bige six lagaya or ball gum ho gae or main ball dhundne gaya or mere wicket bhi gum ho gi 
+* ajj didi aur ayush nain pakistani coins dekh kar coins banaya or coins bhut ache lag rahe the 
+* kal didi ke ghar par exibition party hai 
+* ajj 
  
