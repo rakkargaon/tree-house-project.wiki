@@ -50,5 +50,8 @@ gaya toh phir hum auch ki complate panchayt main nahi denge agar nahi mana toh h
 * kal hum loago nai songs sunte te safaee bhi ki thi aur priya didi aye aur main dar gaya aur laptop ki volume kaam kaar di paar didi ko pata chl gaya 
 * safaee ke baad hum loage cricket khel ne ke liye fields main jane lage aur humne didi ko bola ki ap bhi humare saath khelne fields main chalo didi phir didi nain kha ki main tum loago se BOR ho gaye hu jaab didi nain yahe kaha tou ujhe bhut gillte feel hua 
 * kal kisi nai suchata didi ka laptop kharab kar diya aur didi nain humare class Lga di suchata didi ko badi jal de gussa a jata hai jo ki acha nahi hai 
-### 28,march,2016 
+
+### 28,march,2016
+
+*
  
