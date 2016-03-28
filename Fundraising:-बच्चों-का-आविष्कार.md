@@ -44,4 +44,9 @@ gaya toh phir hum auch ki complate panchayt main nahi denge agar nahi mana toh h
 ### 27,march,2016
 * ajj swarit aur sahil raat ko didi ke ghar main soa thai  aur wo raat ko 1.00am bage soa tha aunone raat ko ake painting banaye thi jise main btaya gaya hai ek amir admi aur ek grib admi amir admi apne ghar ka kachra bhar girata hai aur grib admi apne ghar ka kachra collect karta hai aur aun kachre se kuch chije bana ta tha
 *  ajj sumit nain ake truck bnaya tha aur auce main waste things ki collection thi 
-* 
+*  ajj humare group main naya man aya hai auc ka naam hai ayush saharma hai aur sochata didi nain hum saab loago ko 3 baar leacture diya tha or hum ko acha nahi laga tha
+* phichle kal yugnish nain hose aur didi ka naam likha hai sucheta didi ka nick name micky hai
+* kal maine aur roone nai gloab bana na suru kar diya tha aur wo gloab bhut acha hai 
+* kal hum loago nai songs sunte te safaee bhi ki thi aur priya didi aye aur main dar gaya aur laptop ki volume kaam kaar di paar didi ko pata chl gaya 
+* safaee ke baad hum loage cricket khel ne ke liye fields main jane lage aur humne didi ko bola ki ap bhi humare saath khelne fields main chalo didi phir didi nain kha ki main tum loago se BOR ho gaye hu jaab didi nain yahe kaha tou ujhe bhut gillte feel hua 
+ 
