@@ -53,5 +53,5 @@ gaya toh phir hum auch ki complate panchayt main nahi denge agar nahi mana toh h
 
 ### 28,march,2016
 
-*
+* ajj humare group main 2 more girls nain entry ki thi aur aek boy kartik bhi aya hai ajj harshit nain didi ko bhut prarisan kiya tha
  
