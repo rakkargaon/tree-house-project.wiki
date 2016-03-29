@@ -61,6 +61,6 @@ gaya toh phir hum auch ki complate panchayt main nahi denge agar nahi mana toh h
 * kal didi ke ghar paar hum saab loago nain apne mummy papa aur friends ko exhibition dikhana hai or batana hai ki garrbage ko kabhi bhi waste nahi fankna chaye kyu ki garrbage bhut kaam ka hota hai 
 * kal hum loago nain exhibition ke liye bhut kuch banaya hai jise se hum loago ko saamja saake ki kude kache ka re use kar na sikh saake 
 * kal hum loago nain gloab ko pura kar liya or auce main colour kaar diya or gloab main aek bulb bhi fix kiya tha or auch main holder bhi lagaya or auch main taar bhi lagaya aur wo gloa kar raha tha
-* 
+* yugnish or didi nain new park banaya or nitin nain auch main paint kaar diya or auch main kuch chige bhi lga diye
 
  
