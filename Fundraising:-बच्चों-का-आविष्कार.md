@@ -2,7 +2,7 @@
 
 * my name is arish kapoor  I am 14 years old  I am read in 8th class
 * my school name is Bharti public high school sidhbari
-* my best friend is anil  he is 11 year old 
+* my best friend is anil  he is 15 year old 
 * ajj  ronie aur arish ne truck ka invension kiya hai
 * Nitin aur suchata didi nai ajj bus,butterfly aur sheep bnaya hai
 * pichle kal hum saab nai tree house project ke baare main socha 
