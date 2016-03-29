@@ -13,7 +13,7 @@
 
 ### march,25,2016
 * ajj didi early morning Main jalde get up ho gaye the kyu ki aunho ne mujh se promish kiya tha  didi ki tara hum saab logeo ko apna promise nahi todna chahiye kyo yaah gandi baath hai
-* ajj sochata didi nai meri Email ID bhi bna di hai swarit nae ajj pistal [gun] bnaye hai
+* ajj suchata didi nai meri Email ID bhi bna di hai swarit nae ajj pistal [gun] bnaye hai
 * ajj didi nai solar lamp invent kiya jo ki bhut beautiful hai
 * ajj hamare group main new man aya hai yugnish rana 
 * ajj anil ki bajha se mere ko didi se dant padi gish se mujhe acha nahi laga 
@@ -57,6 +57,8 @@ gaya toh phir hum auch ki complate panchayt main nahi denge agar nahi mana toh h
 * ajj humare group main 2 more girls nain entry ki thi aur aek boy kartik bhi aya hai ajj harshit nain didi ko bhut prarsan kiya tha
 * ajj cricket khelte bakat mene bige six lagaya or ball gum ho gae or main ball dhundne gaya or mere wicket bhi gum ho gi 
 * ajj didi aur ayush nain pakistani coins dekh kar coins banaya or coins bhut ache lag rahe the 
-* kal didi ke ghar par exibition party hai 
-* ajj 
+* kal didi ke ghar par exibition party hai aur hum loago nain kusturba aunty ko chief guste banaya hai 
+* kal didi ke ghar paar hum saab loago nain apne mummy papa aur friends ko exhibition dikhana hai or batana hai ki garrbage ko kabhi bhi waste nahi fankna chaye kyu ki garrbage bhut kaam ka hota hai 
+* kal hum loago nain exhibition ke liye bhut kuch banaya hai jise se hum loago ko saamja saake ki kude kache ka re use kar na sikh saake 
+
  
