@@ -67,4 +67,8 @@ gaya toh phir hum auch ki complate panchayt main nahi denge agar nahi mana toh h
 * kal didi nain mere saath mil kar saafaye bhi ki thi or space empty ho ga or acha lag raha tha 
 
 ### 29,march,2016
- 
+* ajj humara eaxhibition hai or exhibition ke liye saab loage bhut khush hai or hum nain saab loago ko exhibition ke liye apna khun phisina eak kaar diya or humare mehnat raang laye hoge
+* ajj  priya didi aur arish nain mill kaar barar wale balkune ki saafaye ki thi or hum nain bht saara space empty kiya tha 
+* ajj main saafaye kare ke ghar chale gaya thai or aucke baad muje nahi paata ki saab loago nain kya kya kya kiya tha 
+* ajj didi or saab nain continent ke pichter ko wall ke saath chipka diya aur loago saam jaya ki saab se baada continent koan saa hai aur saab se chota koon saa hai yeeh saari bate loago ko saam jaye hai or loago ko purae continent ko explain kaar diya or loagon ki mental ablte ko cheak kiya thai
+* ajj hum loago nain 
